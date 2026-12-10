@@ -150,6 +150,30 @@
       background: linear-gradient(135deg, #33d6ff, #338aff);
 
     }
+    .action-buttons {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .action-buttons a {
+      padding: 0.75rem 1.25rem;
+      border-radius: 30px;
+      background: linear-gradient(135deg, #ff6ec4, #7873f5);
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      transition: transform 0.2s ease, background 0.3s ease;
+    }
+
+    .action-buttons a:hover {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, #33d6ff, #338aff);
+    }
     @media (max-width: 600px) {
       .nav-buttons {
         position: absolute;
@@ -284,11 +308,11 @@
       <p>Discover, analyse and visualise climate data through natural conversation with ClimateClaw, an 
         AI assistant powered by DKRZ's scientific computing infrastructure.</p>
       <img src="gifs/climate-chatbot.gif" alt="ClimateClaw demonstration" />
-      <div class="nav-buttons">
+      <div class="action-buttons">
         <a href="https://climateclaw.github.io/" target="_blank" rel="noopener noreferrer">Learn more ↗</a>
         <a href="https://gems.dkrz.de/chatbot" target="_blank" rel="noopener noreferrer">Try ClimateClaw ↗</a>
-        <a href="#slide4">More</a>
       </div>
+      <div class="nav-buttons"><a href="#slide4">More</a></div>
     </section>
 
     <section class="slide" id="slide4">
